@@ -44,6 +44,14 @@
 
 Labels mean what they say. **Working script** runs today. **Concept demo** uses sample data and is not a launched product. **Notes** are guides and lists.
 
+## Latest releases
+
+- [48PEGASUS Terminals](https://www.48pegasus.com/terminals/index.html): One directory for Research, Knowledge, Tools, Platforms, Projects, Technology, and Developer resources.
+- [Research & Intelligence Library](https://research.48pegasus.com/): Search and filter the published library directly from the landing page.
+- [Project Requirements Builder](https://project.48pegasus.com/): Open the requirements workspace directly from the landing page.
+- [48P-EDU](https://www.48pegasus.com/48p-edu): Explore the public learning preview. Enrollment is not open.
+- [48P-ARK](https://www.48pegasus.com/48p-ark): Branded entry for the private Storage Control workspace. Access is restricted.
+
 ## How I work
 
 1. Name one owner for every job.
