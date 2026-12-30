@@ -11,8 +11,6 @@
 ![Data](https://img.shields.io/badge/public_data-signals-F65120?style=flat-square&labelColor=2F2E2A)
 ![Ops](https://img.shields.io/badge/ops-automation-F1EBDF?style=flat-square&labelColor=2F2E2A)
 
-[![jgbrowning.com](https://img.shields.io/badge/jgbrowning.com-visit-F65120?style=for-the-badge&labelColor=2F2E2A)](https://jgbrowning.com)
-
 </div>
 
 ```
@@ -63,6 +61,6 @@ Labels mean what they say. **Working script** runs today. **Concept demo** uses 
 
 <div align="center">
 
-Built by 48PEGASUS · [jgbrowning.com](https://jgbrowning.com)
+Built by 48PEGASUS
 
 </div>
